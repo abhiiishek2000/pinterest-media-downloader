@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Changelog | PintMediaSaver</title>
+    <meta name="description" content="Changelog for PintMediaSaver - See what's new and what has been improved.">
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <style>
+        :root {
+            --primary-color: #E60023;
+            --secondary-color: #667eea;
+            --dark-color: #111;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: var(--dark-color);
+            color: #e0e0e0;
+        }
+
+        .navbar {
+            background: #1a1a1a;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.3);
+        }
+
+        .navbar-brand {
+            font-size: 1.5rem;
+            font-weight: bold;
+            color: #fff !important;
+        }
+
+        .navbar-brand .text-danger {
+            color: var(--primary-color) !important;
+        }
+
+        .nav-link {
+            color: #e0e0e0 !important;
+        }
+
+        .nav-link:hover {
+            color: var(--primary-color) !important;
+        }
+
+        .content-section {
+            padding: 100px 0 60px;
+            min-height: calc(100vh - 200px);
+        }
+
+        .content-card {
+            background: #1a1a1a;
+            border-radius: 15px;
+            padding: 40px;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.5);
+        }
+
+        h1 {
+            color: #fff;
+            font-size: 2.5rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .version-card {
+            background: #2a2a2a;
+            border-radius: 12px;
+            padding: 25px;
+            margin-bottom: 25px;
+            border-left: 4px solid var(--primary-color);
+            transition: all 0.3s;
+        }
+
+        .version-card:hover {
+            transform: translateX(5px);
+            box-shadow: 0 5px 20px rgba(0,0,0,0.3);
+        }
+
+        .version-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 15px;
+            flex-wrap: wrap;
+        }
+
+        .version-number {
+            color: var(--primary-color);
+            font-size: 1.5rem;
+            font-weight: bold;
+        }
+
+        .version-date {
+            color: #888;
+            font-size: 0.9rem;
+        }
+
+        .version-type {
+            display: inline-block;
+            padding: 4px 12px;
+            border-radius: 12px;
+            font-size: 0.8rem;
+            font-weight: 600;
+            margin-left: 10px;
+        }
+
+        .type-major {
+            background: #c62828;
+            color: white;
+        }
+
+        .type-minor {
+            background: #1565c0;
+            color: white;
+        }
+
+        .type-patch {
+            background: #2e7d32;
+            color: white;
+        }
+
+        .type-feature {
+            background: #7b1fa2;
+            color: white;
+        }
+
+        .changelog-list {
+            list-style: none;
+            padding-left: 0;
+        }
+
+        .changelog-item {
+            color: #aaa;
+            line-height: 1.8;
+            margin-bottom: 10px;
+            padding-left: 25px;
+            position: relative;
+        }
+
+        .changelog-item:before {
+            content: "•";
+            color: var(--primary-color);
+            font-weight: bold;
+            position: absolute;
+            left: 0;
+        }
+
+        .changelog-item strong {
+            color: #fff;
+        }
+
+        .footer {
+            background: #1a1a1a;
+            color: white;
+            padding: 40px 0 20px;
+            margin-top: 60px;
+        }
+
+        .footer a {
+            color: #aaa;
+            text-decoration: none;
+            transition: color 0.3s;
+        }
+
+        .footer a:hover {
+            color: white;
+        }
+
+        .back-link {
+            display: inline-flex;
+            align-items: center;
+            color: var(--primary-color);
+            text-decoration: none;
+            margin-bottom: 2rem;
+            transition: all 0.3s;
+        }
+
+        .back-link:hover {
+            color: #fff;
+            transform: translateX(-5px);
+        }
+
+        .back-link svg {
+            margin-right: 8px;
+        }
+
+        .section-title {
+            color: #fff;
+            font-size: 1.5rem;
+            margin-top: 40px;
+            margin-bottom: 20px;
+            border-bottom: 2px solid #444;
+            padding-bottom: 10px;
+        }
+
+        .section-title:first-of-type {
+            margin-top: 0;
+        }
+    </style>
+</head>
+<body>
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-md fixed-top">
+    <div class="container">
+        <a class="navbar-brand" href="/">
+            PintMediaSaver
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item">
+                    <a class="nav-link" href="/">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="/changelog">Changelog</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="/contact">Contact</a>
+                </li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<!-- Content Section -->
+<section class="content-section">
+    <div class="container">
+        <a href="/" class="back-link">
+            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" viewBox="0 0 16 16">
+                <path fill-rule="evenodd" d="M15 8a.5.5 0 0 0-.5-.5H2.707l3.147-3.146a.5.5 0 1 0-.708-.708l-4 4a.5.5 0 0 0 0 .708l4 4a.5.5 0 0 0 .708-.708L2.707 8.5H14.5A.5.5 0 0 0 15 8z"/>
+            </svg>
+            Back to Home
+        </a>
+
+        <div class="content-card">
+            <h1>Changelog</h1>
+            <p style="color: #888; margin-bottom: 30px;">Track all the updates and improvements made to PintMediaSaver</p>
+
+            <h2 class="section-title">Version 3.1.0 - January 2025</h2>
+            <div class="version-card">
+                <div class="version-header">
+                    <div>
+                        <span class="version-number">v3.1.0</span>
+                        <span class="version-type type-major">Major Update</span>
+                    </div>
+                    <span class="version-date">January 15, 2025</span>
+                </div>
+                <ul class="changelog-list">
+                    <li class="changelog-item"><strong>Dark Mode:</strong> Complete redesign with dark mode as the default theme</li>
+                    <li class="changelog-item"><strong>Rebranding:</strong> Changed from PintDownloader.app to PintMediaSaver</li>
+                    <li class="changelog-item"><strong>New Pages:</strong> Added Privacy Policy, Terms of Service, Contact, and Changelog pages</li>
+                    <li class="changelog-item"><strong>UI Improvements:</strong> Enhanced user interface with modern dark theme</li>
+                    <li class="changelog-item"><strong>Color Scheme:</strong> Implemented Pinterest red (#E60023) as primary color</li>
+                    <li class="changelog-item"><strong>Navigation:</strong> Added new pages to navigation menu</li>
+                    <li class="changelog-item"><strong>Footer Updates:</strong> Updated footer with proper legal links</li>
+                </ul>
+            </div>
+
+            <h2 class="section-title">Version 3.0.0 - December 2024</h2>
+            <div class="version-card">
+                <div class="version-header">
+                    <div>
+                        <span class="version-number">v3.0.0</span>
+                        <span class="version-type type-major">Major Release</span>
+                    </div>
+                    <span class="version-date">December 20, 2024</span>
+                </div>
+                <ul class="changelog-list">
+                    <li class="changelog-item"><strong>Video Support:</strong> Added support for Pinterest video downloads</li>
+                    <li class="changelog-item"><strong>GIF Support:</strong> Implemented GIF download functionality</li>
+                    <li class="changelog-item"><strong>Quality Upgrade:</strong> Automatic quality upgrade for images to originals</li>
+                    <li class="changelog-item"><strong>Direct Streaming:</strong> Implemented direct media streaming for faster downloads</li>
+                    <li class="changelog-item"><strong>URL Resolution:</strong> Added pin.it short URL resolution</li>
+                    <li class="changelog-item"><strong>Error Handling:</strong> Improved error messages and user feedback</li>
+                    <li class="changelog-item"><strong>Performance:</strong> Optimized extraction speed and reliability</li>
+                </ul>
+            </div>
+
+            <h2 class="section-title">Version 2.5.0 - November 2024</h2>
+            <div class="version-card">
+                <div class="version-header">
+                    <div>
+                        <span class="version-number">v2.5.0</span>
+                        <span class="version-type type-minor">Minor Update</span>
+                    </div>
+                    <span class="version-date">November 10, 2024</span>
+                </div>
+                <ul class="changelog-list">
+                    <li class="changelog-item"><strong>Enhanced Parsing:</strong> Improved HTML parsing with BeautifulSoup</li>
+                    <li class="changelog-item"><strong>Meta Tags:</strong> Better extraction of Open Graph meta tags</li>
+                    <li class="changelog-item"><strong>User Agent:</strong> Updated browser user agent for better compatibility</li>
+                    <li class="changelog-item"><strong>Logging:</strong> Added comprehensive logging system</li>
+                    <li class="changelog-item"><strong>Debug Mode:</strong> Added debug page saving for troubleshooting</li>
+                </ul>
+            </div>
+
+            <h2 class="section-title">Version 2.0.0 - October 2024</h2>
+            <div class="version-card">
+                <div class="version-header">
+                    <div>
+                        <span class="version-number">v2.0.0</span>
+                        <span class="version-type type-major">Major Release</span>
+                    </div>
+                    <span class="version-date">October 1, 2024</span>
+                </div>
+                <ul class="changelog-list">
+                    <li class="changelog-item"><strong>Flask Backend:</strong> Rewritten with Flask framework</li>
+                    <li class="changelog-item"><strong>API Endpoints:</strong> Added RESTful API endpoints</li>
+                    <li class="changelog-item"><strong>CORS Support:</strong> Implemented CORS for cross-origin requests</li>
+                    <li class="changelog-item"><strong>Modern UI:</strong> Complete UI redesign with Bootstrap 5</li>
+                    <li class="changelog-item"><strong>Responsive Design:</strong> Mobile-friendly responsive layout</li>
+                    <li class="changelog-item"><strong>Features Section:</strong> Added features showcase</li>
+                    <li class="changelog-item"><strong>How-To Guide:</strong> Added step-by-step instructions</li>
+                </ul>
+            </div>
+
+            <h2 class="section-title">Version 1.5.0 - September 2024</h2>
+            <div class="version-card">
+                <div class="version-header">
+                    <div>
+                        <span class="version-number">v1.5.0</span>
+                        <span class="version-type type-minor">Minor Update</span>
+                    </div>
+                    <span class="version-date">September 15, 2024</span>
+                </div>
+                <ul class="changelog-list">
+                    <li class="changelog-item"><strong>Clipboard Integration:</strong> Added paste from clipboard button</li>
+                    <li class="changelog-item"><strong>Clear Button:</strong> Added clear input functionality</li>
+                    <li class="changelog-item"><strong>Keyboard Support:</strong> Enter key to trigger download</li>
+                    <li class="changelog-item"><strong>Loading States:</strong> Added loading spinner during processing</li>
+                    <li class="changelog-item"><strong>Alert System:</strong> Improved user feedback with alerts</li>
+                </ul>
+            </div>
+
+            <h2 class="section-title">Version 1.0.0 - August 2024</h2>
+            <div class="version-card">
+                <div class="version-header">
+                    <div>
+                        <span class="version-number">v1.0.0</span>
+                        <span class="version-type type-major">Initial Release</span>
+                    </div>
+                    <span class="version-date">August 1, 2024</span>
+                </div>
+                <ul class="changelog-list">
+                    <li class="changelog-item"><strong>Initial Launch:</strong> First public release of PintMediaSaver</li>
+                    <li class="changelog-item"><strong>Basic Download:</strong> Support for Pinterest image downloads</li>
+                    <li class="changelog-item"><strong>Simple Interface:</strong> Clean and minimal user interface</li>
+                    <li class="changelog-item"><strong>No Registration:</strong> Free to use without account creation</li>
+                    <li class="changelog-item"><strong>Fast Processing:</strong> Quick media extraction and download</li>
+                </ul>
+            </div>
+
+            <div style="margin-top: 40px; padding-top: 30px; border-top: 1px solid #444; text-align: center;">
+                <p style="color: #888; margin-bottom: 10px;">Want to suggest a feature or report a bug?</p>
+                <a href="/contact" style="color: var(--primary-color); text-decoration: none; font-weight: 600;">Contact Us →</a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Footer -->
+<footer class="footer">
+    <div class="container">
+        <div class="row">
+            <div class="col-md-6 text-center text-md-start">
+                <p class="mb-0 text-muted">© 2025 PintMediaSaver | All Rights Reserved</p>
+            </div>
+            <div class="col-md-6 text-center text-md-end">
+                <p class="mb-0 text-muted">
+                    Made with <span class="text-danger">♥</span> for Pinterest users
+                </p>
+            </div>
+        </div>
+    </div>
+</footer>
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
+
